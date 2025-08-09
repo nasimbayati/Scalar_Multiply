@@ -63,6 +63,8 @@ Scaled array:
 
 ## Output
 If plotting is enabled, a PNG file will be saved showing the original and scaled array side-by-side.
+![Scalar Multiply Output](output/scalar_multiply.png)
+
 
 ## File Structure
 
@@ -74,4 +76,5 @@ README.md               # Project documentation
 
 ## License
 This project is provided for educational purposes and may be freely used or modified.
+
 
